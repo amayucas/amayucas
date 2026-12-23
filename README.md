@@ -1,10 +1,66 @@
-# 💫 About Me:
-🔭 I’m currently working on Carrefour Spain<br>👯 I’m looking to collaborate on a big project<br>🤝 I’m looking for help with my team<br>🌱 I’m currently learning project leadership<br>💬 Ask me about anything<br>⚡ Fun fact, I love playing video games
+<div align="center">
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/amayucas#6668) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/amayucas/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/amayuelas) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:amayudance@gmail.com) 
+# David Amayuelas Díaz
 
-# 💻 Tech Stack:
-![Swift](https://img.shields.io/badge/swift-F54A2A?style=plastic&logo=swift&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=plastic&logo=kotlin&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=plastic&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=plastic&logo=django&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=plastic&logo=jenkins&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=plastic&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Fastlane](https://img.shields.io/badge/fastlane-%2382bd4e.svg?style=plastic&logo=fastlane&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=plastic&logo=bitbucket&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=plastic&logo=selenium&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=plastic&logo=Arduino&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=plastic&logo=confluence&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=plastic&logo=jira&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=plastic&logo=Gradle&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=plastic&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=plastic&logo=swagger&logoColor=white)
-## 💰 You can help me by Donating
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/amayucas) [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/amayudance) 
+### Senior iOS & Mobile Developer · Tech Product Owner
+
+📍 Madrid, España · Remoto / híbrido
+
+**🟢 Disponible para nuevos proyectos**
+
+[![Web CV](https://img.shields.io/badge/Web%20CV-david--amayuelas--cv.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://david-amayuelas-cv.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-amayuelas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amayuelas)
+
+</div>
+
+## 👋 Sobre mí
+
+- 📱 **Senior iOS & Mobile Developer** con 7+ años de experiencia móvil y 6 años de producción en SwiftUI, Combine y Swift Concurrency.
+- 🛒 **Tech Product Owner de Mi Carrefour**, app con millones de usuarios: estabilidad por encima del 95% y despliegues un 30% más rápidos.
+- 🏗️ **Arquitectura y calidad**: MVVM/MVI, SOLID, CI/CD, testing y entrega continua hasta App Store y Google Play.
+- 🤖 **Divulgación de IA**: comparto vídeos cortos sobre IA, agentes y noticias tech en TikTok, YouTube y X como [@amayucas](https://www.tiktok.com/@amayucas).
+- 🎓 Certificándome en gestión de proyectos. Inglés C1 de trabajo (Cambridge B2 certificado).
+
+## 🧰 Stack tecnológico
+
+| Área | Tecnologías |
+| --- | --- |
+| **iOS** | Swift 6 · SwiftUI · UIKit · Combine · Swift Concurrency · Objective-C · Core Data · XCFramework · SPM · CocoaPods |
+| **Android** | Kotlin · Jetpack Compose · Java · Retrofit |
+| **Testing** | XCTest · Swift Testing · Firebase Test Lab |
+| **CI/CD y calidad** | Fastlane · GitHub Actions · SonarQube · Firebase |
+| **Producto y equipo** | Jira · Confluence · Atlassian suite · Figma |
+
+## 📱 Apps en las que he trabajado
+
+| App | Qué es | Mi papel |
+| --- | --- | --- |
+| **Mi Carrefour** | App de comercio de Carrefour España, millones de usuarios | Mobile Developer y Tech Product Owner |
+| **App interna de RR. HH. · Carrefour** | App creada desde cero para 50.000 empleados | Desarrollo desde cero |
+| **App de transporte · Carrefour** | App interna de transporte | Colaboración en el desarrollo |
+| **IMbox.me** | Mensajería segura para empresas | Android Developer |
+| **[Ryanair Finder](https://github.com/amayucas/Ryanair_lab)** | Buscador de vuelos iOS con SwiftUI y async/await | Proyecto propio |
+| **[MyMeds](https://github.com/amayucas/MyMeds)** | Seguimiento de medicación con Core Data | Proyecto propio |
+
+## 🚀 Proyectos
+
+- ✈️ **[Ryanair_lab](https://github.com/amayucas/Ryanair_lab)** — Buscador de vuelos iOS: SwiftUI, async/await, MVVM y UI personalizada.
+- 💊 **[MyMeds](https://github.com/amayucas/MyMeds)** — App iOS para seguir la toma de medicamentos, con persistencia en Core Data.
+- 🌐 **[david_amayuelas_cv](https://github.com/amayucas/david_amayuelas_cv)** — Mi CV como experiencia web interactiva: [david-amayuelas-cv.vercel.app](https://david-amayuelas-cv.vercel.app).
+
+## 🎬 Divulgación y redes
+
+IA, agentes y noticias tech en 30 segundos 🤖
+
+[![TikTok](https://img.shields.io/badge/TikTok-@amayucas-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@amayucas)
+[![YouTube](https://img.shields.io/badge/YouTube-@amayucas-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@amayucas)
+[![X](https://img.shields.io/badge/X-@amayucas-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/amayucas)
+[![Instagram](https://img.shields.io/badge/Instagram-@amayucas-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/amayucas/)
+
+---
+
+<div align="center">
+
+Si algo de lo que comparto te ayuda, una ⭐ en el repo siempre se agradece.
+
+</div>
