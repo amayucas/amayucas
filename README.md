@@ -57,6 +57,13 @@ IA, agentes y noticias tech en 30 segundos 🤖
 [![X](https://img.shields.io/badge/X-@amayucas-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/amayucas)
 [![Instagram](https://img.shields.io/badge/Instagram-@amayucas-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/amayucas/)
 
+## 💛 Valora mi trabajo
+
+Si mis proyectos o vídeos te han ayudado, puedes apoyarme con una donación. ¡Gracias!
+
+[![PayPal](https://img.shields.io/badge/PayPal-Donar-003087?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/Amayu)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Inv%C3%ADtame%20a%20un%20caf%C3%A9-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/amayucas)
+
 ---
 
 <div align="center">
