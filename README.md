@@ -49,6 +49,7 @@
 - 🌐 **[david_amayuelas_cv](https://github.com/amayucas/david_amayuelas_cv)** — Mi CV como experiencia web interactiva: [david-amayuelas-cv.vercel.app](https://david-amayuelas-cv.vercel.app).
 - 🔌 **[guia-servidor-mcp](https://github.com/amayucas/guia-servidor-mcp)** — Guía en español para crear tu propio servidor MCP, con ejemplos en Python y TypeScript.
 - 🤖 **[agents-from-scratch](https://github.com/amayucas/agents-from-scratch)** — Implementación educativa en Python de agentes de IA desde cero: bucle de tool calling, salidas estructuradas, orquestación, RAG y memoria, sin frameworks de agentes.
+- 📇 **[personal-crm](https://github.com/amayucas/personal-crm)** (repositorio privado) — CRM personal para gestionar contactos, empresas, interacciones y seguimientos, con tablero kanban de candidaturas, importación/exportación CSV y modo oscuro (React 19 + Vite, Express 5, SQLite).
 
 ## 🎬 Divulgación y redes
 
@@ -64,6 +65,7 @@ IA, agentes y noticias tech en 30 segundos 🤖
 Si mis proyectos o vídeos te han ayudado, puedes apoyarme con una donación. ¡Gracias!
 
 [![PayPal](https://img.shields.io/badge/PayPal-Donar-003087?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/Amayu)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Inv%C3%ADtame%20a%20un%20caf%C3%A9-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/amayucas)
 
 ---
 
