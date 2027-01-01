@@ -2,7 +2,7 @@
 
 # David Amayuelas Díaz
 
-### Senior iOS & Mobile Developer · Tech Product Owner
+### Senior iOS & Mobile Developer
 
 📍 Madrid, España · Remoto / híbrido
 
@@ -15,11 +15,11 @@
 
 ## 👋 Sobre mí
 
-- 📱 **Senior iOS & Mobile Developer** con 7+ años de experiencia móvil y 6 años de producción en SwiftUI, Combine y Swift Concurrency.
-- 🛒 **Tech Product Owner de Mi Carrefour**, app con millones de usuarios: estabilidad por encima del 95% y despliegues un 30% más rápidos.
+- 📱 **Senior iOS & Mobile Developer** con 7 años de experiencia en desarrollo móvil, con SwiftUI, Combine y Swift Concurrency en producción.
+- 🛒 **Mobile Developer con funciones de Tech Product Owner en Mi Carrefour**, la app de comercio de Carrefour España: estabilidad de ~50% a ~99% y despliegues un 30% más rápidos.
 - 🏗️ **Arquitectura y calidad**: MVVM/MVI, SOLID, CI/CD, testing y entrega continua hasta App Store y Google Play.
 - 🤖 **Divulgación de IA**: comparto vídeos cortos sobre IA, agentes y noticias tech en TikTok, YouTube y X como [@amayucas](https://www.tiktok.com/@amayucas).
-- 🎓 Certificándome en gestión de proyectos. Inglés C1 de trabajo (Cambridge B2 certificado).
+- 🎓 Certificándome en gestión de proyectos. Inglés B2 (Cambridge).
 
 ## 🧰 Stack tecnológico
 
@@ -35,7 +35,7 @@
 
 | App | Qué es | Mi papel |
 | --- | --- | --- |
-| **Mi Carrefour** | App de comercio de Carrefour España, millones de usuarios | Mobile Developer y Tech Product Owner |
+| **Mi Carrefour** | App de comercio de Carrefour España | Mobile Developer (funciones de Tech Product Owner) |
 | **App interna de RR. HH. · Carrefour** | App creada desde cero para 50.000 empleados | Desarrollo desde cero |
 | **App de transporte · Carrefour** | App interna de transporte | Colaboración en el desarrollo |
 | **IMbox.me** | Mensajería segura para empresas | Android Developer |
@@ -47,6 +47,8 @@
 - ✈️ **[Ryanair_lab](https://github.com/amayucas/Ryanair_lab)** — Buscador de vuelos iOS: SwiftUI, async/await, MVVM y UI personalizada.
 - 💊 **[MyMeds](https://github.com/amayucas/MyMeds)** — App iOS para seguir la toma de medicamentos, con persistencia en Core Data.
 - 🌐 **[david_amayuelas_cv](https://github.com/amayucas/david_amayuelas_cv)** — Mi CV como experiencia web interactiva: [david-amayuelas-cv.vercel.app](https://david-amayuelas-cv.vercel.app).
+- 🔌 **[guia-servidor-mcp](https://github.com/amayucas/guia-servidor-mcp)** — Guía en español para crear tu propio servidor MCP, con ejemplos en Python y TypeScript.
+- 🤖 **[agents-from-scratch](https://github.com/amayucas/agents-from-scratch)** — Implementación educativa en Python de agentes de IA desde cero: bucle de tool calling, salidas estructuradas, orquestación, RAG y memoria, sin frameworks de agentes.
 
 ## 🎬 Divulgación y redes
 
@@ -62,12 +64,13 @@ IA, agentes y noticias tech en 30 segundos 🤖
 Si mis proyectos o vídeos te han ayudado, puedes apoyarme con una donación. ¡Gracias!
 
 [![PayPal](https://img.shields.io/badge/PayPal-Donar-003087?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/Amayu)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Inv%C3%ADtame%20a%20un%20caf%C3%A9-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/amayucas)
 
 ---
 
 <div align="center">
 
 Si algo de lo que comparto te ayuda, una ⭐ en el repo siempre se agradece.
+
+© 2027 David Amayuelas Díaz
 
 </div>
